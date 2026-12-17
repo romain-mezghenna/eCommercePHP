@@ -63,7 +63,7 @@ if (isset($messageconfirmation)) echo '<h1>' . $messageconfirmation . '</h1>';
 require(File::build_path(array("view", static::$object, $view . ".php")));
 ?>
 </body>
-<footer>©classic.motorsport Created by Mezghenna Romain, Castel Florian, Shun Cathelot</footer>
+<footer>©classic.motorsport Created by Mezghenna Romain</footer>
 
 
 </html>
